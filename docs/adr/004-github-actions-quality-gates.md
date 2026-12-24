@@ -17,3 +17,4 @@ Keep `helloAlenGeorge.yaml` unchanged. Add CI, E2E, quality, release, and Pages 
 - Pull requests get a visible process, not only a local checklist.
 - The original exam workflow still prints its greeting on `main`.
 - Pages deployment is optional and documented separately from the API.
+- The Pages workflow is manual (`workflow_dispatch`) until the repository owner enables GitHub Pages.

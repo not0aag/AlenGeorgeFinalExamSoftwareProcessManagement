@@ -8,3 +8,5 @@ test-results
 apps/api/prisma/*.db
 **/*.db
 .env
+**/.env
+!**/.env.example
