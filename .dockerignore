@@ -1,0 +1,10 @@
+node_modules
+**/node_modules
+**/dist
+**/coverage
+.git
+playwright-report
+test-results
+apps/api/prisma/*.db
+**/*.db
+.env
