@@ -21,12 +21,7 @@ Cadence is a team sprint board: kanban flow, sprint planning, burndown, and velo
 - Create sprints, activate a time box, and edit task details.
 - Inspect burndown and velocity charts in light or dark mode.
 
-Demo login:
-
-- Email: `alen@cadence.dev`
-- Password: `CadenceDemo!2026`
-
-These credentials are public and intended only for local evaluation.
+Demo login: the sign-in form is prefilled with the seeded local account `alen@cadence.dev`. Those values exist only for local evaluation and are not production credentials.
 
 ## Architecture
 
