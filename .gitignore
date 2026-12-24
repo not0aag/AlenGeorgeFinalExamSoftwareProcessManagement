@@ -7,10 +7,9 @@ coverage/
 *.tsbuildinfo
 
 .env
-.env.local
-.env.*.local
+.env.*
 !.env.example
-!apps/api/.env
+!**/.env.example
 
 apps/api/prisma/*.db
 apps/api/prisma/*.db-journal

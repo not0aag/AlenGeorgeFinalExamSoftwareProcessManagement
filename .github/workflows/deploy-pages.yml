@@ -1,9 +1,10 @@
 name: Deploy Pages
 
+# GitHub Pages must be enabled by the repository owner before this workflow can succeed.
+# Trigger it manually from the Actions tab after enabling Pages:
+# https://github.com/not0aag/AlenGeorgeFinalExamSoftwareProcessManagement/settings/pages
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
 
 permissions:
   contents: read

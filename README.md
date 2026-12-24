@@ -48,7 +48,7 @@ npm run dev
 - Web: http://localhost:5173
 - API: http://localhost:3001/api/health
 
-Copy `.env.example` if you want to override ports or the JWT secret.
+Local scripts load `.env` when it exists, then fall back to `.env.example` and a local SQLite path. Copy `.env.example` to `.env` if you want to override ports or the JWT secret.
 
 ### Docker
 
@@ -79,7 +79,7 @@ npm run e2e
 | [`e2e.yml`](.github/workflows/e2e.yml)                   | Playwright against the running stack                           |
 | [`quality.yml`](.github/workflows/quality.yml)           | Dependency audit and CodeQL                                    |
 | [`release.yml`](.github/workflows/release.yml)           | Tag-driven GitHub Release                                      |
-| [`deploy-pages.yml`](.github/workflows/deploy-pages.yml) | Static frontend build for GitHub Pages                         |
+| [`deploy-pages.yml`](.github/workflows/deploy-pages.yml) | Manual GitHub Pages deploy after Pages is enabled              |
 
 The original exam workflow is still in place:
 
