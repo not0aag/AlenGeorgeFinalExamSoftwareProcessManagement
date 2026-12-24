@@ -1,0 +1,41 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Source Sans 3', 'Segoe UI', sans-serif;
+  --color-paper: #f3eee4;
+  --color-ink: #1c1917;
+  --color-copper: #c45c26;
+  --color-copper-soft: #e8a15a;
+  --color-moss: #3f6b4d;
+  --color-clay: #8a5a44;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(circle at top left, rgba(232, 161, 90, 0.16), transparent 32%),
+    radial-gradient(circle at 80% 0%, rgba(63, 107, 77, 0.12), transparent 28%), var(--color-paper);
+  color: var(--color-ink);
+}
+
+.dark body {
+  background:
+    radial-gradient(circle at top left, rgba(232, 161, 90, 0.12), transparent 30%),
+    radial-gradient(circle at 90% 10%, rgba(63, 107, 77, 0.16), transparent 26%), #141210;
+  color: #f4efe6;
+}
+
+:focus-visible {
+  outline: 2px solid #c45c26;
+  outline-offset: 2px;
+}

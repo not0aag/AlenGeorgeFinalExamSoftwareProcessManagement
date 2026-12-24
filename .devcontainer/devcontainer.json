@@ -1,0 +1,11 @@
+{
+  "name": "Cadence SPM Showcase",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "postCreateCommand": "npm install && npm run db:setup",
+  "forwardPorts": [3001, 5173],
+  "customizations": {
+    "vscode": {
+      "extensions": ["dbaeumer.vscode-eslint", "esbenp.prettier-vscode"]
+    }
+  }
+}
